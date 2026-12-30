@@ -22,6 +22,7 @@ fn main() {
     assert_eq!(EvenNumber::try_from(9), Err(()));
 
     // Try Into
+    // Triển khai try_from của kiểu dữ liệu sẽ nạp vào  
     let result: Result<EvenNumber, ()> = 9i32.try_into();
     assert_eq!(result, Ok(EvenNumber(8)));
     let result: Result<EvenNumber, ()> = 25i32.try_into();
